@@ -1,0 +1,40 @@
+{
+  "name": "website-tech-stack-detector-mcp",
+  "version": "1.0.0",
+  "description": "Website Technology Stack Detector MCP Server for Claude & Cursor. Detect CMS, frameworks, e-commerce, and analytics.",
+  "type": "module",
+  "bin": {
+    "website-tech-stack-detector-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "cursor",
+    "tech-stack",
+    "wappalyzer",
+    "cms-detector",
+    "sales-intelligence",
+    "b2b-prospecting",
+    "smithery",
+    "glama"
+  ],
+  "author": "Abdul-Basit-Zahid",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.7.3"
+  }
+}
