@@ -3,6 +3,7 @@
 [![smithery badge](https://smithery.ai/badge/website-tech-stack-detector-mcp)](https://smithery.ai/server/website-tech-stack-detector-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![MCP](https://img.shields.io/badge/MCP-1.6.0-green.svg)](https://modelcontextprotocol.io/)
+[![Live Visitors](https://komarev.com/ghpvc/?username=Abdul-Basit-Zahid-website-tech-stack-detector-mcp&label=Live+Visitors&color=0e75b6&style=flat)](https://github.com/Abdul-Basit-Zahid/website-tech-stack-detector-mcp)
 
 Website Technology Stack Detector MCP Server for Claude & Cursor. Detect CMS, frameworks, e-commerce, and analytics. Built for **Claude Desktop**, **Cursor IDE**, **Windsurf**, and **Cline**.
 
